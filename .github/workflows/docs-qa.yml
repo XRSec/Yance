@@ -22,8 +22,7 @@ jobs:
         run: python3 -m unittest scripts/test_docs_qa.py
       - name: Markdownlint
         # v24.2.0
-        uses: "DavidAnson/markdownlint-cli2-action@\
-          21c1be1b93ad9ed58fa840aacc3f279cde2a72ff"
+        uses: "DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7"
         with:
           globs: "**/*.md"
       - name: Lightweight external link check
